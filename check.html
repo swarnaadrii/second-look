@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Check — Second Look</title>
+
+    <link rel="stylesheet" href="../style.css">
+
+</head>
+
+
+<body>
+
+
+    <header class="nav">
+
+        <a href="../index.html" class="brand">
+            <span>2nd</span> Look
+        </a>
+
+
+        <nav>
+
+            <a href="../index.html">
+                Home
+            </a>
+
+            <a href="play.html">
+                Play
+            </a>
+
+            <a href="check.html" class="active">
+                Check
+            </a>
+
+            <a href="learn.html">
+                Learn
+            </a>
+
+            <a href="results.html">
+                Results
+            </a>
+
+        </nav>
+
+    </header>
+
+
+
+    <main class="page">
+
+
+        <section class="page-header">
+
+            <p class="eyebrow">
+                LINK CHECK
+            </p>
+
+
+            <h1>
+                Before you click,
+                <span>take a second look.</span>
+            </h1>
+
+
+            <p class="lead">
+
+                Enter a suspicious-looking link and
+                Second Look will point out common
+                warning signs.
+
+            </p>
+
+        </section>
+
+
+
+        <!-- CHECKER -->
+
+        <section class="checker-box">
+
+            <label class="checker-label" for="urlInput">
+                Paste a link
+            </label>
+
+
+            <div class="checker-input-row">
+
+                <input type="text" id="urlInput" class="checker-input" placeholder="example.com/login"
+                    autocomplete="off">
+
+
+                <button class="btn primary" onclick="checkLink()">
+                    Check link
+                </button>
+
+            </div>
+
+
+            <p class="checker-help">
+
+                Tip: You don't need to open the link.
+                We're looking only at visible characteristics.
+
+            </p>
+
+        </section>
+
+
+
+        <!-- RESULT -->
+
+        <section id="checkerResult" class="checker-result">
+
+        </section>
+
+
+
+        <!-- REMINDER -->
+
+        <section class="check-reminder">
+
+            <div class="reminder-icon">
+                🛡️
+            </div>
+
+
+            <div>
+
+                <h3>
+                    A warning sign isn't proof.
+                </h3>
+
+
+                <p>
+
+                    This checker is an educational tool.
+                    It identifies common patterns that
+                    deserve a second look. When unsure,
+                    verify through an official source.
+
+                </p>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+
+    <footer>
+
+        <p>
+            Second Look • Interactive Digital Awareness Project
+        </p>
+
+    </footer>
+
+
+
+    <script src="../script.js"></script>
+
+</body>
+
+</html>

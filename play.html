@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Play — Second Look</title>
+
+    <link rel="stylesheet" href="../style.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- NAVIGATION -->
+
+    <header class="nav">
+
+        <a href="../index.html" class="brand">
+            <span>2nd</span> Look
+        </a>
+
+
+        <nav>
+
+            <a href="../index.html">
+                Home
+            </a>
+
+            <a href="play.html" class="active">
+                Play
+            </a>
+
+            <a href="check.html">
+                Check
+            </a>
+
+            <a href="learn.html">
+                Learn
+            </a>
+
+            <a href="results.html">
+                Results
+            </a>
+
+        </nav>
+
+    </header>
+
+
+
+    <!-- GAME -->
+
+    <main class="page">
+
+
+        <section class="page-header">
+
+            <p class="eyebrow">
+                SECOND LOOK • CHALLENGE 01
+            </p>
+
+
+            <h1>
+                Would you
+                <span>trust this?</span>
+            </h1>
+
+
+            <p class="lead">
+
+                Something landed in your inbox.
+                What would you do?
+
+            </p>
+
+        </section>
+
+
+
+        <!-- MESSAGE -->
+
+        <section class="game-card">
+
+
+            <div class="message-top">
+
+                <span>
+                    📩 New message
+                </span>
+
+                <span>
+                    Just now
+                </span>
+
+            </div>
+
+
+            <div class="message">
+
+                <p class="message-sender">
+                    Security Team
+                </p>
+
+
+                <h2>
+                    Your account needs verification
+                </h2>
+
+
+                <p>
+
+                    We detected unusual activity
+                    on your account.
+
+                    Your account may be suspended
+                    today unless you verify your
+                    information immediately.
+
+                </p>
+
+
+                <div class="fake-link">
+
+                    verify-account.example
+
+                </div>
+
+
+                <p>
+
+                    Please enter your password and
+                    verification code to continue.
+
+                </p>
+
+            </div>
+
+
+
+            <!-- CHOICES -->
+
+            <div class="choice-area">
+
+                <p class="choice-label">
+                    What would you do?
+                </p>
+
+
+                <button class="choice" onclick="makeDecision('click')">
+
+                    🔗 Click the link
+
+                </button>
+
+
+                <button class="choice" onclick="makeDecision('reply')">
+
+                    💬 Reply to the message
+
+                </button>
+
+
+                <button class="choice" onclick="makeDecision('ignore')">
+
+                    🚫 Ignore it
+
+                </button>
+
+
+                <button class="choice" onclick="makeDecision('verify')">
+
+                    🔍 Verify through the official website
+
+                </button>
+
+            </div>
+
+
+
+            <!-- RESULT -->
+
+            <div id="gameResult" class="game-result">
+
+            </div>
+            <!-- NEXT SCENARIO -->
+
+            <button id="nextScenario" class="btn secondary next-scenario" onclick="nextScenario()"
+                style="display:none;">
+                Next scenario →
+            </button>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            Second Look • Interactive Digital Awareness Project
+        </p>
+
+    </footer>
+
+
+
+    <script src="../script.js"></script>
+
+</body>
+
+</html>

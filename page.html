@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Play — Second Look</title>
+
+    <link rel="stylesheet" href="../style.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- NAVIGATION -->
+
+    <header class="nav">
+
+        <a href="../index.html" class="brand">
+            <span>2nd</span> Look
+        </a>
+
+
+        <nav>
+
+            <a href="../index.html">
+                Home
+            </a>
+
+            <a href="play.html" class="active">
+                Play
+            </a>
+
+            <a href="check.html">
+                Check
+            </a>
+
+            <a href="learn.html">
+                Learn
+            </a>
+
+            <a href="results.html">
+                Results
+            </a>
+
+        </nav>
+
+    </header>
+
+
+
+    <main>
+
+
+        <!-- GAME INTRO -->
+
+        <section class="game-intro">
+
+            <p class="eyebrow">
+                SCENARIO 01 • PHISHING
+            </p>
+
+
+            <h1>
+                Something just
+                <span>arrived.</span>
+            </h1>
+
+
+            <p class="lead">
+
+                You receive this message while
+                using your phone.
+
+                Before you decide what to do,
+                investigate it.
+
+            </p>
+
+
+            <div class="game-progress">
+
+                <span class="progress-active">
+                    01
+                </span>
+
+                <span>02</span>
+
+                <span>03</span>
+
+                <span>04</span>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- MESSAGE -->
+
+        <section class="game-area">
+
+
+            <div class="message-card">
+
+
+                <div class="message-top">
+
+                    <div class="avatar">
+                        B
+                    </div>
+
+
+                    <div>
+
+                        <strong>
+                            Bank Support
+                        </strong>
+
+                        <small>
+                            support@secure-bank.example
+                        </small>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="message-body">
+
+                    <p>
+                        ⚠️ <strong>Urgent:</strong>
+                    </p>
+
+
+                    <p>
+
+                        We detected unusual activity
+                        on your account.
+
+                    </p>
+
+
+                    <p>
+
+                        Your account may be restricted
+                        within 24 hours.
+
+                    </p>
+
+
+                    <p>
+
+                        Verify your information now
+                        to keep your account active.
+
+                    </p>
+
+
+                    <button class="fake-link" onclick="showLink()">
+
+                        Verify account
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- INVESTIGATION -->
+
+            <div class="investigation">
+
+
+                <div class="investigation-heading">
+
+                    <p class="eyebrow">
+                        INVESTIGATE
+                    </p>
+
+                    <h2>
+                        What do you notice?
+                    </h2>
+
+                    <p class="muted">
+
+                        You can inspect the clues
+                        before making your decision.
+
+                    </p>
+
+                </div>
+
+
+
+                <div class="clue-grid">
+
+
+                    <!-- SENDER -->
+
+                    <button class="clue" onclick="inspectClue('sender')">
+
+                        <span>
+                            👤
+                        </span>
+
+                        <strong>
+                            Inspect sender
+                        </strong>
+
+                        <small>
+                            Who sent this?
+                        </small>
+
+                    </button>
+
+
+
+                    <!-- LINK -->
+
+                    <button class="clue" onclick="inspectClue('link')">
+
+                        <span>
+                            🔗
+                        </span>
+
+                        <strong>
+                            Inspect link
+                        </strong>
+
+                        <small>
+                            Where does it lead?
+                        </small>
+
+                    </button>
+
+
+
+                    <!-- LANGUAGE -->
+
+                    <button class="clue" onclick="inspectClue('language')">
+
+                        <span>
+                            💬
+                        </span>
+
+                        <strong>
+                            Inspect message
+                        </strong>
+
+                        <small>
+                            What is it asking?
+                        </small>
+
+                    </button>
+
+
+
+                    <!-- PRESSURE -->
+
+                    <button class="clue" onclick="inspectClue('pressure')">
+
+                        <span>
+                            ⏰
+                        </span>
+
+                        <strong>
+                            Check the pressure
+                        </strong>
+
+                        <small>
+                            Why the urgency?
+                        </small>
+
+                    </button>
+
+
+                </div>
+
+
+
+                <!-- CLUE RESULT -->
+
+                <div id="clue-result" class="clue-result">
+
+                    <p class="muted">
+                        Select a clue above to investigate it.
+                    </p>
+
+                </div>
+
+
+
+                <!-- FINAL DECISION -->
+
+                <div class="decision-box">
+
+
+                    <p class="eyebrow">
+                        YOUR DECISION
+                    </p>
+
+
+                    <h2>
+                        What would you do?
+                    </h2>
+
+
+                    <div class="decision-buttons">
+
+
+                        <button onclick="makeDecision('click')">
+
+                            🔗 Click the link
+
+                        </button>
+
+
+                        <button onclick="makeDecision('reply')">
+
+                            💬 Reply to the message
+
+                        </button>
+
+
+                        <button onclick="makeDecision('verify')">
+
+                            🛡️ Verify through the official source
+
+                        </button>
+
+
+                        <button onclick="makeDecision('ignore')">
+
+                            🗑️ Delete it immediately
+
+                        </button>
+
+
+                    </div>
+
+
+                </div>
+
+
+
+                <!-- DECISION RESULT -->
+
+                <div id="decision-result" class="decision-result">
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <footer>
+
+        <p>
+            Second Look • Interactive Digital Awareness Project
+        </p>
+
+    </footer>
+
+
+
+    <!-- JAVASCRIPT -->
+
+    <script>
+
+        function inspectClue(type) {
+
+            const result =
+                document.getElementById("clue-result");
+
+
+            if (type === "sender") {
+
+                result.innerHTML = `
+                    <strong>👤 Sender</strong>
+                    <p>
+                        The sender address uses
+                        <b>secure-bank.example</b>
+                        instead of the bank's known official domain.
+                        That is a warning sign.
+                    </p>
+                `;
+
+            }
+
+
+            else if (type === "link") {
+
+                result.innerHTML = `
+                    <strong>🔗 Link</strong>
+                    <p>
+                        The link does not clearly lead
+                        to the bank's official website.
+                        Don't trust a link simply because
+                        the message looks professional.
+                    </p>
+                `;
+
+            }
+
+
+            else if (type === "language") {
+
+                result.innerHTML = `
+                    <strong>💬 Message</strong>
+                    <p>
+                        The message asks you to verify
+                        information through a link.
+                        Unexpected requests for sensitive
+                        information deserve extra caution.
+                    </p>
+                `;
+
+            }
+
+
+            else if (type === "pressure") {
+
+                result.innerHTML = `
+                    <strong>⏰ Pressure</strong>
+                    <p>
+                        "Within 24 hours" creates urgency.
+                        Scammers often use pressure to make
+                        people act before they think.
+                    </p>
+                `;
+
+            }
+
+        }
+
+
+
+        function showLink() {
+
+            const result =
+                document.getElementById("clue-result");
+
+
+            result.innerHTML = `
+                <strong>🔗 Link preview</strong>
+                <p>
+                    This example uses
+                    <b>verify-account.example</b>.
+                    The domain does not match the
+                    bank's official website.
+                </p>
+            `;
+
+        }
+
+
+
+        function makeDecision(choice) {
+
+            const result =
+                document.getElementById("decision-result");
+
+
+            if (choice === "verify") {
+
+                result.className =
+                    "decision-result correct";
+
+                result.innerHTML = `
+                    <h3>🛡️ Good decision.</h3>
+
+                    <p>
+                        You avoided the suspicious link
+                        and chose to verify through an
+                        official source instead.
+                    </p>
+
+                    <strong>
+                        +100 awareness points
+                    </strong>
+                `;
+
+            }
+
+
+            else if (choice === "click") {
+
+                result.className =
+                    "decision-result warning";
+
+                result.innerHTML = `
+                    <h3>⚠️ Take a second look.</h3>
+
+                    <p>
+                        Clicking an unexpected link can
+                        expose you to a fake website.
+                        Check the sender and destination
+                        first.
+                    </p>
+
+                    <strong>
+                        +20 awareness points
+                    </strong>
+                `;
+
+            }
+
+
+            else if (choice === "reply") {
+
+                result.className =
+                    "decision-result warning";
+
+                result.innerHTML = `
+                    <h3>⚠️ Not the safest choice.</h3>
+
+                    <p>
+                        Replying can confirm that your
+                        account is active and may continue
+                        the conversation with the sender.
+                    </p>
+
+                    <strong>
+                        +30 awareness points
+                    </strong>
+                `;
+
+            }
+
+
+            else if (choice === "ignore") {
+
+                result.className =
+                    "decision-result good";
+
+                result.innerHTML = `
+                    <h3>👍 Better, but verify first.</h3>
+
+                    <p>
+                        Deleting suspicious messages is
+                        safer than interacting with them.
+                        However, if you are unsure whether
+                        an account issue is real, verify
+                        through the official source.
+                    </p>
+
+                    <strong>
+                        +70 awareness points
+                    </strong>
+                `;
+
+            }
+
+        }
+
+    </script>
+
+
+</body>
+
+</html>
